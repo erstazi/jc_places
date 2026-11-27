@@ -19,20 +19,22 @@ jc_places = {
   pos_not_set = false,
   prison_pos = prison_pos,
   places = {
-    { name = "spawn", setting = "static_spawnpoint", label = S("Spawn"), web_label = "Spawn", },
-    { name = "apt", setting = "apartment_pos", label = S("Apartment"),  web_label = "Apartment", },
-    { name = "condos", setting = "spawncondo_pos", label = S("Condos"),  web_label = "Condos", },
-    { name = "mine", setting = "mine_pos", label = S("Public Mine"), web_label = "Public Mine", },
-    { name = "mall", setting = "mall_pos", label = S("Shopping Mall"), web_label = "Shopping Mall", },
-    { name = "stadium", setting = "stadium_pos", label = S("Stadium"), web_label = "Stadium", },
-    { name = "farm", setting = "farm_pos", label = S("Public Farm"), web_label = "Public Farm", },
-    { name = "city", setting = "city_pos", label = S("City"), web_label = "City Hall", },
-    { name = "horses", setting = "horses_pos", label = S("Horse Track"), web_label = "Horse Track", },
-    { name = "archery", setting = "archery_pos", label = S("Archery Range"), web_label = "Archery Range", },
-    { name = "church", setting = "church_pos", label = S("Church of Just-Craft"), web_label = "Church of Just-Craft", },
-    { name = "prison", setting = "prison_visitor_pos", label = S("Prison Visitation"), web_label = "Prison", },
-    { name = "balrog", setting = "balrog_pos", label = 'Balrog', web_label = "Balrog", },
-    { name = "pvp", setting = "pvp_pos", label = S('PvP Arena'), web_label = "PvP Arena", },
+    { name = "spawn", setting = "static_spawnpoint", label = S("Spawn"), web_label = "Spawn", publish = true, },
+    { name = "apt", setting = "apartment_pos", label = S("Apartment"),  web_label = "Apartment", publish = true, },
+    { name = "condos", setting = "spawncondo_pos", label = S("Condos"),  web_label = "Condos", publish = true, },
+    { name = "mine", setting = "mine_pos", label = S("Public Mine"), web_label = "Public Mine", publish = true, },
+    { name = "mall", setting = "mall_pos", label = S("Shopping Mall"), web_label = "Shopping Mall", publish = true, },
+    { name = "stadium", setting = "stadium_pos", label = S("Stadium"), web_label = "Stadium", publish = true, },
+    { name = "farm", setting = "farm_pos", label = S("Public Farm"), web_label = "Public Farm", publish = true, },
+    { name = "city", setting = "city_pos", label = S("City"), web_label = "City Hall", publish = true, },
+    { name = "horses", setting = "horses_pos", label = S("Horse Track"), web_label = "Horse Track", publish = true, },
+    { name = "archery", setting = "archery_pos", label = S("Archery Range"), web_label = "Archery Range", publish = true, },
+    { name = "church", setting = "church_pos", label = S("Church of Just-Craft"), web_label = "Church of Just-Craft", publish = true, },
+    { name = "prison", setting = "prison_visitor_pos", label = S("Prison Visitation"), web_label = "Prison", publish = true, },
+    { name = "balrog", setting = "balrog_pos", label = 'Balrog', web_label = "Balrog", publish = true, },
+    { name = "pvp", setting = "pvp_pos", label = S('PvP Arena'), web_label = "PvP Arena", publish = true, },
+    { name = "hang", setting = "hang_pos", label = S('Hang Glider Tower'), web_label = "Hang Glider Tower", publish = true, },
+    { name = "hangup", setting = "hangup_pos", label = S('Hang Glider Tower Top'), web_label = "Hang Glider Tower Top", publish = false, },
   },
 }
 
@@ -359,16 +361,18 @@ local function get_places_data()
   end
 
   for _, place in ipairs(jc_places.places) do
-    local pos = jc_places.get_pos(place)
+    if place.publish ~= false then
+      local pos = jc_places.get_pos(place)
 
-    if pos then
-      places[#places + 1] = {
-        name = place.name,
-        label = place.web_label or place.name,
-        x = math.floor(pos.x),
-        y = math.floor(pos.y),
-        z = math.floor(pos.z),
-      }
+      if pos then
+        places[#places + 1] = {
+          name = place.name,
+          label = place.web_label or place.name,
+          x = math.floor(pos.x),
+          y = math.floor(pos.y),
+          z = math.floor(pos.z),
+        }
+      end
     end
   end
 

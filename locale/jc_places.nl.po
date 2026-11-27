@@ -76,3 +76,9 @@ msgstr "Gevangenisbezoek"
 
 msgid "PvP Arena"
 msgstr "PvP Arena"
+
+msgid "Hang Glider Tower"
+msgstr "Deltavliegertoren"
+
+msgid "Hang Glider Tower Top"
+msgstr "Bovenkant van de deltavliegertoren"

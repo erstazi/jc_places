@@ -76,3 +76,9 @@ msgstr "Visite de la Prison"
 
 msgid "PvP Arena"
 msgstr "Arène PvP"
+
+msgid "Hang Glider Tower"
+msgstr "Tour de deltaplane"
+
+msgid "Hang Glider Tower Top"
+msgstr "Sommet de la tour de deltaplane"

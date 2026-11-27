@@ -76,3 +76,9 @@ msgstr "Посещение тюрьмы"
 
 msgid "PvP Arena"
 msgstr "Арена PvP"
+
+msgid "Hang Glider Tower"
+msgstr "Башня для дельтапланов"
+
+msgid "Hang Glider Tower Top"
+msgstr "Вершина башни для дельтапланов"

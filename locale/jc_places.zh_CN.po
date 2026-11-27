@@ -76,3 +76,9 @@ msgstr "监狱探视"
 
 msgid "PvP Arena"
 msgstr "玩家对战竞技场"
+
+msgid "Hang Glider Tower"
+msgstr "三角翼滑翔塔"
+
+msgid "Hang Glider Tower Top"
+msgstr "三角翼滑翔塔顶部"

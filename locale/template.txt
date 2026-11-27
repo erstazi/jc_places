@@ -23,3 +23,5 @@ Public Farm=
 Church of Just-Craft=
 Prison Visitation=
 PvP Arena=
+Hang Glider Tower=
+Hang Glider Tower Top=

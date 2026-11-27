@@ -76,3 +76,9 @@ msgstr "Gefängnisbesuch"
 
 msgid "PvP Arena"
 msgstr "PvP-Arena"
+
+msgid "Hang Glider Tower"
+msgstr "Hängegleiterturm"
+
+msgid "Hang Glider Tower Top"
+msgstr "Spitze des Hängegleiterturms"

@@ -79,3 +79,9 @@ msgstr "Prison Visitation"
 
 msgid "PvP Arena"
 msgstr "PvP Arena"
+
+msgid "Hang Glider Tower"
+msgstr "Hang Glider Tower"
+
+msgid "Hang Glider Tower Top"
+msgstr "Hang Glider Tower Top"

@@ -75,3 +75,9 @@ msgstr ""
 
 msgid "PvP Arena"
 msgstr ""
+
+msgid "Hang Glider Tower"
+msgstr ""
+
+msgid "Hang Glider Tower Top"
+msgstr ""
