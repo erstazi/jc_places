@@ -158,23 +158,25 @@ function jc_places.show_places(name)
     .. "scroll_container[0.6,1.2;9.5,6.2;jc_places_scroll;vertical;1]"
 
   for i, place in ipairs(jc_places.places) do
-    local y = 0.2 + ((i - 1) * row_height)
+    if place.publish ~= false then
+      local y = 0.2 + ((i - 1) * row_height)
 
-    local label_text =
-      core.colorize("yellow", "/" .. place.name)
-      .. " - "
-      .. core.formspec_escape(place.label)
+      local label_text =
+        core.colorize("yellow", "/" .. place.name)
+        .. " - "
+        .. core.formspec_escape(place.label)
 
-    if supports_area_labels then
+      if supports_area_labels then
+        formspec = formspec
+          .. "label[0.2," .. y .. ";5.8,0.8;" .. label_text .. "]"
+      else
+        formspec = formspec
+          .. "label[0.2," .. y .. ";" .. label_text .. "]"
+      end
+
       formspec = formspec
-        .. "label[0.2," .. y .. ";5.8,0.8;" .. label_text .. "]"
-    else
-      formspec = formspec
-        .. "label[0.2," .. y .. ";" .. label_text .. "]"
+        .. "button[6.7," .. (y - 0.08) .. ";3.0,0.6;teleport_" .. place.name .. ";" .. core.formspec_escape(S("Teleport")) .. "]"
     end
-
-    formspec = formspec
-      .. "button[6.7," .. (y - 0.08) .. ";3.0,0.6;teleport_" .. place.name .. ";" .. core.formspec_escape(S("Teleport")) .. "]"
   end
 
   formspec = formspec
